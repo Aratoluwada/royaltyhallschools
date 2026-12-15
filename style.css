@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
 :root {
   --purple: #280247;
@@ -23,7 +23,7 @@ html {
 }
 
 body {
-  font-family: 'DM Sans', Verdana, sans-serif;
+  font-family: 'Poppins', sans-serif;
   background: var(--lavender);
   color: var(--purple);
   overflow-x: hidden
@@ -64,7 +64,7 @@ img {
   display: flex;
   align-items: center;
   gap: 11px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   color: var(--purple)
 }
@@ -156,10 +156,10 @@ img {
 }
 
 .hero h1 {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: clamp(45px,5.2vw,72px);
   line-height: 1.01;
-  letter-spacing: -3px;
+  letter-spacing: -1px;
   color: var(--purple)
 }
 
@@ -308,7 +308,7 @@ img {
   display: flex;
   align-items: center;
   gap: 7px;
-  font-family: 'Space Grotesk';
+  font-family: 'Poppins', sans-serif;
   font-size: 11px;
   letter-spacing: 0
 }
@@ -480,10 +480,10 @@ img {
 .campus h2,
 .pathways h2,
 .admissions h2 {
-  font-family: 'Space Grotesk';
+  font-family: 'Poppins', sans-serif;
   font-size: clamp(35px,4vw,53px);
   line-height: 1.08;
-  letter-spacing: -2px
+  letter-spacing: -.8px
 }
 
 .section-heading p {
@@ -522,7 +522,7 @@ img {
 }
 
 .feature-card h3 {
-  font-family: 'Space Grotesk';
+  font-family: 'Poppins', sans-serif;
   font-size: 22px;
   margin-bottom: 10px
 }
@@ -536,7 +536,7 @@ img {
   position: absolute;
   top: 23px;
   right: 25px;
-  font-family: 'Space Grotesk';
+  font-family: 'Poppins', sans-serif;
   font-size: 12px;
   opacity: .5
 }
@@ -621,7 +621,7 @@ img {
 }
 
 .why-grid h3 {
-  font-family: 'Space Grotesk';
+  font-family: 'Poppins', sans-serif;
   font-size: 17px;
   margin-bottom: 8px
 }
@@ -717,7 +717,7 @@ img {
 }
 
 .pathway-grid h3 {
-  font-family: 'Space Grotesk';
+  font-family: 'Poppins', sans-serif;
   font-size: 20px;
   margin-bottom: 8px
 }
@@ -812,7 +812,7 @@ img {
 }
 
 .footer-main h4 {
-  font-family: 'Space Grotesk';
+  font-family: 'Poppins', sans-serif;
   font-size: 14px;
   margin-bottom: 18px
 }
@@ -966,7 +966,7 @@ img {
   }
   .hero h1 {
     font-size: 45px;
-    letter-spacing: -2px
+    letter-spacing: -.8px
   }
   .hero-copy > p {
     font-size: 14px
@@ -1159,7 +1159,7 @@ img {
   right: 22px;
 
   color: #fff;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 12px;
   font-weight: 700;
 
@@ -1200,7 +1200,7 @@ img {
 
   color: #fff;
 
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 21px;
   line-height: 1.15;
 }
@@ -1266,10 +1266,10 @@ img {
 
 .about-hero-content h1 {
   margin: 18px 0 22px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: clamp(48px, 6vw, 78px);
   line-height: .98;
-  letter-spacing: -3px;
+  letter-spacing: -1px;
 }
 
 .about-hero-content h1 span {
@@ -1336,7 +1336,7 @@ img {
 }
 
 .about-image-label strong {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 20px;
 }
 
@@ -1354,10 +1354,10 @@ img {
 
 .section-heading h2 {
   margin-top: 12px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: clamp(36px, 5vw, 58px);
   line-height: 1;
-  letter-spacing: -2px;
+  letter-spacing: -.8px;
 }
 
 .section-heading h2 span {
@@ -1380,7 +1380,7 @@ img {
 .history-year strong {
   display: block;
   color: var(--bright);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: clamp(60px, 8vw, 100px);
   line-height: .9;
 }
@@ -1439,10 +1439,10 @@ img {
 .philosophy-inner blockquote {
   max-width: 850px;
   margin: 25px auto;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: clamp(30px, 5vw, 55px);
   line-height: 1.08;
-  letter-spacing: -2px;
+  letter-spacing: -.8px;
 }
 
 .philosophy-inner p {
@@ -1486,7 +1486,7 @@ img {
 
 .mv-card h2 {
   margin: 14px 0;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 30px;
 }
 
@@ -1547,7 +1547,7 @@ img {
 
 .value-card h3 {
   margin-bottom: 10px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 20px;
 }
 
@@ -1594,10 +1594,10 @@ img {
 
 .academic-content h2 {
   margin: 15px 0 20px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: clamp(35px, 5vw, 55px);
   line-height: 1;
-  letter-spacing: -2px;
+  letter-spacing: -.8px;
 }
 
 .academic-content h2 span {
@@ -1635,7 +1635,7 @@ img {
 .curriculum-item strong {
   display: block;
   margin-bottom: 4px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
 }
 
 .curriculum-item p {
@@ -1672,7 +1672,7 @@ img {
 
 .environment-card h3 {
   margin-bottom: 10px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 20px;
 }
 
@@ -1700,10 +1700,10 @@ img {
 
 .about-cta h2 {
   margin: 12px 0;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: clamp(35px, 5vw, 55px);
   line-height: 1;
-  letter-spacing: -2px;
+  letter-spacing: -.8px;
 }
 
 .about-cta h2 span {
@@ -1758,7 +1758,7 @@ img {
 
   .about-hero-content h1 {
     font-size: 45px;
-    letter-spacing: -2px;
+    letter-spacing: -.8px;
   }
 
   .about-hero-image {
@@ -1871,7 +1871,7 @@ img {
   font-size: clamp(56px, 7vw, 88px);
   line-height: 0.95;
   font-weight: 800;
-  letter-spacing: -0.04em;
+  letter-spacing: -.02em;
 }
 
 .about-hero-content h2 {
@@ -2140,7 +2140,7 @@ img {
 
   font-weight: 800;
 
-  letter-spacing: -0.03em;
+  letter-spacing: -.015em;
 }
 
 
@@ -2390,10 +2390,10 @@ body {
     }
 
     .gallery-hero h1 {
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Poppins', sans-serif;
       font-size: clamp(52px, 8vw, 105px);
       line-height: .9;
-      letter-spacing: -.055em;
+      letter-spacing: -.025em;
       margin: 0;
     }
 
@@ -2415,7 +2415,7 @@ body {
       bottom: 55px;
       z-index: 2;
       color: rgba(255,255,255,.16);
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Poppins', sans-serif;
       font-size: clamp(80px, 14vw, 190px);
       font-weight: 700;
       line-height: .7;
@@ -2447,10 +2447,10 @@ body {
     }
 
     .gallery-intro h2 {
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Poppins', sans-serif;
       font-size: clamp(35px, 5vw, 62px);
       line-height: 1;
-      letter-spacing: -.045em;
+      letter-spacing: -.02em;
       margin: 12px 0 0;
       color: var(--purple);
     }
@@ -2608,10 +2608,10 @@ body {
     }
 
     .featured-info h3 {
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Poppins', sans-serif;
       font-size: clamp(30px, 4vw, 48px);
       line-height: 1;
-      letter-spacing: -.04em;
+      letter-spacing: -.02em;
       margin: 15px 0 20px;
     }
 
@@ -2654,10 +2654,10 @@ body {
     }
 
     .gallery-section-heading h2 {
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Poppins', sans-serif;
       font-size: clamp(30px, 4vw, 48px);
       line-height: 1;
-      letter-spacing: -.04em;
+      letter-spacing: -.02em;
       margin: 0;
     }
 
@@ -2748,7 +2748,7 @@ body {
     }
 
     .gallery-overlay-content strong {
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Poppins', sans-serif;
       font-size: 18px;
     }
 
@@ -2895,10 +2895,10 @@ body {
     .gallery-cta h2 {
       position: relative;
       z-index: 1;
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Poppins', sans-serif;
       font-size: clamp(32px, 5vw, 58px);
       line-height: .95;
-      letter-spacing: -.045em;
+      letter-spacing: -.02em;
       margin: 0;
       max-width: 650px;
     }
@@ -3154,10 +3154,10 @@ body {
 
     .contact-hero h1 {
       margin: 0;
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Poppins', sans-serif;
       font-size: clamp(44px, 7vw, 84px);
       line-height: .94;
-      letter-spacing: -.055em;
+      letter-spacing: -.025em;
     }
 
     .contact-hero p {
@@ -3177,10 +3177,10 @@ body {
     .contact-intro h2 {
       max-width: 760px;
       margin: 0;
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Poppins', sans-serif;
       font-size: clamp(30px, 5vw, 55px);
       line-height: 1.02;
-      letter-spacing: -.045em;
+      letter-spacing: -.02em;
     }
 
     .contact-intro p {
@@ -3233,7 +3233,7 @@ body {
 
     .contact-card h3 {
       margin: 0 0 8px;
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Poppins', sans-serif;
       font-size: 20px;
     }
 
@@ -3278,10 +3278,10 @@ body {
     .contact-info h2,
     .contact-form-wrap h2 {
       margin: 0;
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Poppins', sans-serif;
       font-size: clamp(30px, 4vw, 46px);
       line-height: 1;
-      letter-spacing: -.04em;
+      letter-spacing: -.02em;
     }
 
     .contact-info > p {
@@ -3318,7 +3318,7 @@ body {
     .contact-address strong {
       display: block;
       margin-bottom: 6px;
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Poppins', sans-serif;
       font-size: 14px;
     }
 
@@ -3372,7 +3372,7 @@ body {
     }
 
     .contact-social-card strong {
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Poppins', sans-serif;
       font-size: 14px;
     }
 
@@ -3431,7 +3431,7 @@ body {
       outline: none;
       background: #faf8fc;
       color: var(--ink);
-      font-family: "DM Sans", sans-serif;
+      font-family: 'Poppins', sans-serif;
       font-size: 13px;
       transition:
         border-color .2s ease,
@@ -3460,7 +3460,7 @@ body {
       padding: 14px 22px;
       background: var(--bright);
       color: #fff;
-      font-family: "DM Sans", sans-serif;
+      font-family: 'Poppins', sans-serif;
       font-size: 13px;
       font-weight: 700;
       cursor: pointer;
@@ -3488,10 +3488,10 @@ body {
 
     .map-heading h2 {
       margin: 0;
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Poppins', sans-serif;
       font-size: clamp(30px, 4vw, 48px);
       line-height: 1;
-      letter-spacing: -.04em;
+      letter-spacing: -.02em;
     }
 
     .map-heading p {
@@ -3561,10 +3561,10 @@ body {
 
     .contact-cta h2 {
       margin: 0;
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Poppins', sans-serif;
       font-size: clamp(30px, 5vw, 52px);
       line-height: 1;
-      letter-spacing: -.04em;
+      letter-spacing: -.02em;
     }
 
     .contact-cta p {
@@ -3801,11 +3801,11 @@ body {
 
   margin-bottom: 18px;
 
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: clamp(42px, 6vw, 72px);
   font-weight: 700;
   line-height: .98;
-  letter-spacing: -2px;
+  letter-spacing: -.8px;
 }
 
 .register-hero h1 span {
@@ -3865,10 +3865,10 @@ body {
 .register-intro h2 {
   color: var(--purple);
 
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: clamp(28px, 4vw, 40px);
   line-height: 1.1;
-  letter-spacing: -1px;
+  letter-spacing: -.3px;
 }
 
 .register-intro > p {
@@ -3934,7 +3934,7 @@ body {
   background: var(--pale);
   color: var(--bright);
 
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 11px;
   font-weight: 700;
 }
@@ -3944,7 +3944,7 @@ body {
 
   color: var(--purple);
 
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 21px;
   line-height: 1.2;
 }
@@ -4015,7 +4015,7 @@ body {
   background: var(--white);
   color: var(--ink);
 
-  font-family: 'DM Sans', Verdana, sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 13px;
 
   outline: none;
@@ -4170,7 +4170,7 @@ body {
 
   color: var(--purple);
 
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 15px;
 }
 
@@ -4247,7 +4247,7 @@ body {
 
   color: var(--purple);
 
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 15px;
 }
 
@@ -4315,7 +4315,7 @@ body {
   background: var(--bright);
   color: var(--white);
 
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 12px;
   font-weight: 700;
 
@@ -4390,7 +4390,7 @@ body {
 
   .register-hero h1 {
     font-size: 44px;
-    letter-spacing: -1.5px;
+    letter-spacing: -.5px;
   }
 
   .register-hero-content > p {
@@ -4591,11 +4591,11 @@ body {
 .facilities-hero h1 {
   max-width: 760px;
   margin-bottom: 22px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: clamp(48px, 7vw, 82px);
   font-weight: 700;
   line-height: .97;
-  letter-spacing: -3px;
+  letter-spacing: -1px;
 }
 
 .facilities-hero h1 span {
@@ -4664,10 +4664,10 @@ body {
   max-width: 720px;
   margin-bottom: 22px;
   color: var(--purple);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: clamp(35px, 5vw, 58px);
   line-height: 1;
-  letter-spacing: -2px;
+  letter-spacing: -.8px;
 }
 
 .facilities-intro-copy h2 span {
@@ -4754,7 +4754,7 @@ body {
   border-radius: 12px;
   background: rgba(255,255,255,.9);
   color: var(--bright);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 11px;
   font-weight: 700;
 }
@@ -4776,10 +4776,10 @@ body {
 .facility-feature-content h2 {
   margin-bottom: 20px;
   color: var(--purple);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: clamp(36px, 4.5vw, 55px);
   line-height: 1;
-  letter-spacing: -2px;
+  letter-spacing: -.8px;
 }
 
 .facility-feature-content > p {
@@ -4836,10 +4836,10 @@ body {
 
 .learning-resources-heading h2 {
   color: var(--white);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: clamp(40px, 5vw, 62px);
   line-height: .98;
-  letter-spacing: -2px;
+  letter-spacing: -.8px;
 }
 
 .learning-resources-heading h2 span {
@@ -4916,7 +4916,7 @@ body {
 
 .resource-card-overlay h3 {
   margin-bottom: 7px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 20px;
 }
 
@@ -4947,10 +4947,10 @@ body {
 
 .gallery-heading h2 {
   color: var(--purple);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: clamp(40px, 5vw, 62px);
   line-height: .98;
-  letter-spacing: -2px;
+  letter-spacing: -.8px;
 }
 
 .gallery-heading h2 span {
@@ -5054,10 +5054,10 @@ body {
 
 .facilities-cta-inner h2 {
   color: var(--purple);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: clamp(30px, 4vw, 48px);
   line-height: 1;
-  letter-spacing: -1.5px;
+  letter-spacing: -.5px;
 }
 
 .facilities-cta-inner h2 strong {
@@ -5073,7 +5073,7 @@ body {
   border-radius: 10px;
   background: var(--bright);
   color: var(--white);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 11px;
   font-weight: 700;
   transition: .25s ease;
@@ -5261,7 +5261,7 @@ body.lightbox-open {
 
   .facilities-hero h1 {
     font-size: 45px;
-    letter-spacing: -2px;
+    letter-spacing: -.8px;
   }
 
   .facilities-hero-content > p {
@@ -5401,4 +5401,60 @@ body.lightbox-open {
 
 .footer-bottom a.footer-credit:hover {
   color: var(--bright)
+}
+
+
+/* Footer layout and icons */
+.footer-main {
+  grid-template-columns: 1.6fr .8fr .8fr 1.5fr;
+  align-items: start
+}
+
+.footer-about > p {
+  max-width: 300px
+}
+
+.footer-main .footer-lines {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 14px
+}
+
+.footer-main .footer-lines li {
+  display: grid;
+  grid-template-columns: 18px 1fr;
+  gap: 12px;
+  align-items: start;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted)
+}
+
+.footer-main .footer-lines i {
+  color: var(--bright);
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: center
+}
+
+.footer-main .footer-lines a {
+  color: var(--ink);
+  font-weight: 600;
+  overflow-wrap: anywhere
+}
+
+.footer-main .footer-lines a:hover {
+  color: var(--bright)
+}
+
+@media (max-width: 900px) {
+  .footer-main {
+    grid-template-columns: 1fr 1fr
+  }
+
+  .footer-main > div:last-child {
+    grid-column: 1/-1
+  }
 }
