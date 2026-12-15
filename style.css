@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
-
 :root {
   --purple: #280247;
   --bright: #8c03fc;
@@ -54,7 +52,7 @@ img {
   padding: 0 24px;
   background: rgba(255,255,255,.94);
   backdrop-filter: blur(14px);
-  border-radius: 18px;
+  border-radius: 6px;
   display: flex;
   align-items: center;
   box-shadow: 0 8px 25px rgba(0,0,0,.12)
@@ -64,7 +62,7 @@ img {
   display: flex;
   align-items: center;
   gap: 11px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-weight: 700;
   color: var(--purple)
 }
@@ -108,7 +106,7 @@ img {
   padding: 12px 25px;
   background: var(--purple);
   color: #fff !important;
-  border-radius: 11px;
+  border-radius: 6px;
   box-shadow: 0 5px 12px rgba(40,2,71,.25)
 }
 
@@ -123,7 +121,7 @@ img {
   border: 0;
   background: var(--purple);
   color: #fff;
-  border-radius: 10px;
+  border-radius: 6px;
   width: 44px;
   height: 44px;
   font-size: 18px
@@ -156,7 +154,7 @@ img {
 }
 
 .hero h1 {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: clamp(45px,5.2vw,72px);
   line-height: 1.01;
   letter-spacing: -3px;
@@ -193,7 +191,7 @@ img {
   justify-content: center;
   gap: 11px;
   padding: 14px 23px;
-  border-radius: 11px;
+  border-radius: 6px;
   font-size: 13px;
   font-weight: 700;
   transition: .25s ease
@@ -211,7 +209,7 @@ img {
 }
 
 .btn-secondary {
-  background: #fff;
+  background: var(--paper);
   color: var(--purple);
   box-shadow: 0 8px 18px rgba(40,2,71,.12)
 }
@@ -243,7 +241,7 @@ img {
   position: relative;
   margin-left: auto;
   width: min(510px,100%);
-  border-radius: 30px 150px 30px 30px;
+  border-radius: 6px 6px 6px 6px;
   overflow: hidden;
   box-shadow: var(--shadow);
   transform: rotate(1.5deg)
@@ -308,7 +306,7 @@ img {
   display: flex;
   align-items: center;
   gap: 7px;
-  font-family: 'Space Grotesk';
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 11px;
   letter-spacing: 0
 }
@@ -334,7 +332,7 @@ img {
   background: rgba(255,255,255,.92);
   backdrop-filter: blur(12px);
   border: 1px solid rgba(255,255,255,.55);
-  border-radius: 15px;
+  border-radius: 6px;
   padding: 13px 17px;
   box-shadow: 0 10px 25px rgba(0,0,0,.18)
 }
@@ -391,7 +389,7 @@ img {
 }
 
 .carousel-btn:hover {
-  background: #fff;
+  background: var(--paper);
   color: var(--purple);
   transform: translateY(-2px)
 }
@@ -407,7 +405,7 @@ img {
   display: block;
   width: 0;
   height: 100%;
-  background: #fff;
+  background: var(--paper);
   transform-origin: left;
   transition: width 4.5s linear
 }
@@ -425,7 +423,7 @@ img {
 .stats {
   background: var(--purple);
   color: #fff;
-  border-radius: 24px;
+  border-radius: 6px;
   padding: 28px 35px;
   display: grid;
   grid-template-columns: repeat(4,1fr);
@@ -480,7 +478,7 @@ img {
 .campus h2,
 .pathways h2,
 .admissions h2 {
-  font-family: 'Space Grotesk';
+  font-family: 'Newsreader', Georgia, serif;
   font-size: clamp(35px,4vw,53px);
   line-height: 1.08;
   letter-spacing: -2px
@@ -502,7 +500,7 @@ img {
 .feature-card {
   min-height: 330px;
   padding: 30px;
-  border-radius: 22px;
+  border-radius: 6px;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -522,7 +520,7 @@ img {
 }
 
 .feature-card h3 {
-  font-family: 'Space Grotesk';
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 22px;
   margin-bottom: 10px
 }
@@ -536,7 +534,7 @@ img {
   position: absolute;
   top: 23px;
   right: 25px;
-  font-family: 'Space Grotesk';
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 12px;
   opacity: .5
 }
@@ -551,7 +549,7 @@ img {
 }
 
 .light-card {
-  background: #fff
+  background: var(--paper)
 }
 
 .purple-card {
@@ -564,8 +562,8 @@ img {
 }
 
 .why {
-  background: #fff;
-  border-radius: 30px;
+  background: var(--paper);
+  border-radius: 6px;
   padding: 80px;
   display: grid;
   grid-template-columns: .75fr 1.25fr;
@@ -599,7 +597,7 @@ img {
 .why-grid article {
   padding: 25px;
   border: 1px solid var(--line);
-  border-radius: 17px;
+  border-radius: 6px;
   transition: .3s ease
 }
 
@@ -621,7 +619,7 @@ img {
 }
 
 .why-grid h3 {
-  font-family: 'Space Grotesk';
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 17px;
   margin-bottom: 8px
 }
@@ -641,7 +639,7 @@ img {
 }
 
 .campus-image {
-  border-radius: 30px 120px 30px 30px;
+  border-radius: 6px 6px 6px 6px;
   overflow: hidden;
   box-shadow: var(--shadow);
   transform: rotate(-1deg)
@@ -697,9 +695,9 @@ img {
 }
 
 .pathway-grid article {
-  background: #fff;
+  background: var(--paper);
   padding: 30px 24px;
-  border-radius: 18px;
+  border-radius: 6px;
   min-height: 220px;
   transition: .3s ease
 }
@@ -717,7 +715,7 @@ img {
 }
 
 .pathway-grid h3 {
-  font-family: 'Space Grotesk';
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 20px;
   margin-bottom: 8px
 }
@@ -739,7 +737,7 @@ img {
 .admissions-inner {
   background: var(--purple);
   color: #fff;
-  border-radius: 28px;
+  border-radius: 6px;
   padding: 65px 70px;
   display: flex;
   align-items: center;
@@ -776,7 +774,7 @@ img {
 }
 
 .btn-white {
-  background: #fff;
+  background: var(--paper);
   color: var(--purple);
   white-space: nowrap
 }
@@ -787,7 +785,7 @@ img {
 }
 
 .footer {
-  background: #fff;
+  background: var(--paper);
   padding-top: 65px
 }
 
@@ -812,7 +810,7 @@ img {
 }
 
 .footer-main h4 {
-  font-family: 'Space Grotesk';
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 14px;
   margin-bottom: 18px
 }
@@ -888,8 +886,8 @@ img {
     top: 66px;
     left: 0;
     right: 0;
-    background: #fff;
-    border-radius: 16px;
+    background: var(--paper);
+    border-radius: 6px;
     padding: 15px;
     display: none;
     flex-direction: column;
@@ -972,8 +970,7 @@ img {
     font-size: 14px
   }
   .hero-card {
-    border-radius: 24px 90px 24px 24px
-  }
+    border-radius: 6px 6px 6px 6px}
   .hero-card img {
     height: 100%
   }
@@ -1008,8 +1005,7 @@ img {
     padding-bottom: 90px
   }
   .campus-image {
-    border-radius: 24px 90px 24px 24px
-  }
+    border-radius: 6px 6px 6px 6px}
   .campus-image img {
     height: 340px
   }
@@ -1098,7 +1094,7 @@ img {
   position: relative;
   min-height: 390px;
   overflow: hidden;
-  border-radius: 22px;
+  border-radius: 6px;
   padding: 0;
   color: #fff;
   isolation: isolate;
@@ -1159,7 +1155,7 @@ img {
   right: 22px;
 
   color: #fff;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 12px;
   font-weight: 700;
 
@@ -1200,7 +1196,7 @@ img {
 
   color: #fff;
 
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 21px;
   line-height: 1.15;
 }
@@ -1235,7 +1231,7 @@ img {
 @media (max-width: 600px) {
   .image-excellence-grid .image-feature-card {
     min-height: 360px;
-    border-radius: 18px;
+    border-radius: 6px;
   }
 
   .image-excellence-grid .feature-card-content {
@@ -1266,7 +1262,7 @@ img {
 
 .about-hero-content h1 {
   margin: 18px 0 22px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: clamp(48px, 6vw, 78px);
   line-height: .98;
   letter-spacing: -3px;
@@ -1302,7 +1298,7 @@ img {
   position: relative;
   height: 530px;
   overflow: hidden;
-  border-radius: 30px 130px 30px 30px;
+  border-radius: 6px 6px 6px 6px;
   box-shadow: var(--shadow);
 }
 
@@ -1336,7 +1332,7 @@ img {
 }
 
 .about-image-label strong {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 20px;
 }
 
@@ -1354,7 +1350,7 @@ img {
 
 .section-heading h2 {
   margin-top: 12px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: clamp(36px, 5vw, 58px);
   line-height: 1;
   letter-spacing: -2px;
@@ -1373,14 +1369,14 @@ img {
 
 .history-year {
   padding: 35px;
-  border-radius: 25px;
+  border-radius: 6px;
   background: var(--pale);
 }
 
 .history-year strong {
   display: block;
   color: var(--bright);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: clamp(60px, 8vw, 100px);
   line-height: .9;
 }
@@ -1415,7 +1411,7 @@ img {
   position: relative;
   overflow: hidden;
   padding: 65px;
-  border-radius: 30px;
+  border-radius: 6px;
   background: var(--purple);
   color: #fff;
   text-align: center;
@@ -1439,7 +1435,7 @@ img {
 .philosophy-inner blockquote {
   max-width: 850px;
   margin: 25px auto;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: clamp(30px, 5vw, 55px);
   line-height: 1.08;
   letter-spacing: -2px;
@@ -1464,12 +1460,12 @@ img {
 
 .mv-card {
   padding: 40px;
-  border-radius: 25px;
+  border-radius: 6px;
   background: var(--pale);
 }
 
 .mv-card.vision-card {
-  background: #fff;
+  background: var(--paper);
   border: 1px solid rgba(40,2,71,.08);
 }
 
@@ -1486,7 +1482,7 @@ img {
 
 .mv-card h2 {
   margin: 14px 0;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 30px;
 }
 
@@ -1514,8 +1510,8 @@ img {
   padding: 30px;
   min-height: 245px;
   overflow: hidden;
-  border-radius: 22px;
-  background: #fff;
+  border-radius: 6px;
+  background: var(--paper);
   border: 1px solid rgba(40,2,71,.08);
   transition: .3s ease;
 }
@@ -1547,7 +1543,7 @@ img {
 
 .value-card h3 {
   margin-bottom: 10px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 20px;
 }
 
@@ -1572,7 +1568,7 @@ img {
   position: relative;
   height: 500px;
   overflow: hidden;
-  border-radius: 25px;
+  border-radius: 6px;
 }
 
 .academic-image img {
@@ -1594,7 +1590,7 @@ img {
 
 .academic-content h2 {
   margin: 15px 0 20px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: clamp(35px, 5vw, 55px);
   line-height: 1;
   letter-spacing: -2px;
@@ -1635,7 +1631,7 @@ img {
 .curriculum-item strong {
   display: block;
   margin-bottom: 4px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
 }
 
 .curriculum-item p {
@@ -1660,7 +1656,7 @@ img {
 
 .environment-card {
   padding: 35px;
-  border-radius: 22px;
+  border-radius: 6px;
   background: var(--pale);
 }
 
@@ -1672,7 +1668,7 @@ img {
 
 .environment-card h3 {
   margin-bottom: 10px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 20px;
 }
 
@@ -1693,14 +1689,14 @@ img {
   gap: 40px;
   margin-bottom: 70px;
   padding: 55px;
-  border-radius: 30px;
+  border-radius: 6px;
   background: var(--purple);
   color: #fff;
 }
 
 .about-cta h2 {
   margin: 12px 0;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: clamp(35px, 5vw, 55px);
   line-height: 1;
   letter-spacing: -2px;
@@ -1763,7 +1759,7 @@ img {
 
   .about-hero-image {
     height: 380px;
-    border-radius: 22px 80px 22px 22px;
+    border-radius: 6px 6px 6px 6px;
   }
 
   .philosophy-inner {
@@ -1983,7 +1979,7 @@ img {
 
   overflow: hidden !important;
 
-  border-radius: 24px;
+  border-radius: 6px;
 
   background: #280247;
 
@@ -2113,7 +2109,7 @@ img {
 
   margin-bottom: 20px;
 
-  border-radius: 14px;
+  border-radius: 6px;
 
   background: rgba(255, 255, 255, 0.13);
 
@@ -2332,7 +2328,7 @@ body {
       align-items: flex-end;
       position: relative;
       margin: 0 15px;
-      border-radius: 0 0 34px 34px;
+      border-radius: 0 0 6px 6px;
       overflow: hidden;
       background: var(--purple);
     }
@@ -2390,7 +2386,7 @@ body {
     }
 
     .gallery-hero h1 {
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Newsreader', Georgia, serif;
       font-size: clamp(52px, 8vw, 105px);
       line-height: .9;
       letter-spacing: -.055em;
@@ -2415,7 +2411,7 @@ body {
       bottom: 55px;
       z-index: 2;
       color: rgba(255,255,255,.16);
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Newsreader', Georgia, serif;
       font-size: clamp(80px, 14vw, 190px);
       font-weight: 700;
       line-height: .7;
@@ -2447,7 +2443,7 @@ body {
     }
 
     .gallery-intro h2 {
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Newsreader', Georgia, serif;
       font-size: clamp(35px, 5vw, 62px);
       line-height: 1;
       letter-spacing: -.045em;
@@ -2491,7 +2487,7 @@ body {
       background: transparent;
       color: var(--muted);
       padding: 9px 15px;
-      border-radius: 100px;
+      border-radius: 6px;
       font: inherit;
       font-size: 11px;
       font-weight: 700;
@@ -2507,9 +2503,9 @@ body {
 
     .shuffle-btn {
       border: 1px solid var(--line);
-      background: var(--white);
+      background: var(--paper);
       color: var(--purple);
-      border-radius: 100px;
+      border-radius: 6px;
       padding: 10px 16px;
       display: inline-flex;
       align-items: center;
@@ -2542,7 +2538,7 @@ body {
       grid-template-columns: 1.45fr .75fr;
       min-height: 510px;
       background: var(--purple);
-      border-radius: 28px;
+      border-radius: 6px;
       overflow: hidden;
       box-shadow: var(--shadow);
     }
@@ -2581,10 +2577,10 @@ body {
       left: 25px;
       top: 25px;
       z-index: 2;
-      background: var(--white);
+      background: var(--paper);
       color: var(--purple);
       padding: 8px 13px;
-      border-radius: 100px;
+      border-radius: 6px;
       font-size: 9px;
       font-weight: 700;
       text-transform: uppercase;
@@ -2608,7 +2604,7 @@ body {
     }
 
     .featured-info h3 {
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Newsreader', Georgia, serif;
       font-size: clamp(30px, 4vw, 48px);
       line-height: 1;
       letter-spacing: -.04em;
@@ -2629,7 +2625,7 @@ body {
       background: var(--bright);
       color: var(--white);
       padding: 13px 18px;
-      border-radius: 100px;
+      border-radius: 6px;
       font: inherit;
       font-size: 10px;
       font-weight: 700;
@@ -2654,7 +2650,7 @@ body {
     }
 
     .gallery-section-heading h2 {
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Newsreader', Georgia, serif;
       font-size: clamp(30px, 4vw, 48px);
       line-height: 1;
       letter-spacing: -.04em;
@@ -2679,7 +2675,7 @@ body {
       break-inside: avoid;
       margin-bottom: 18px;
       position: relative;
-      border-radius: 20px;
+      border-radius: 6px;
       overflow: hidden;
       cursor: pointer;
       background: var(--purple);
@@ -2748,7 +2744,7 @@ body {
     }
 
     .gallery-overlay-content strong {
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Newsreader', Georgia, serif;
       font-size: 18px;
     }
 
@@ -2800,7 +2796,7 @@ body {
       max-width: 100%;
       max-height: 82vh;
       object-fit: contain;
-      border-radius: 12px;
+      border-radius: 6px;
     }
 
     .lightbox-close {
@@ -2819,7 +2815,7 @@ body {
     }
 
     .lightbox-close:hover {
-      background: var(--white);
+      background: var(--paper);
       color: var(--purple);
     }
 
@@ -2848,7 +2844,7 @@ body {
 
     .lightbox-prev:hover,
     .lightbox-next:hover {
-      background: var(--white);
+      background: var(--paper);
       color: var(--purple);
     }
 
@@ -2871,7 +2867,7 @@ body {
       margin-bottom: 100px;
       background: var(--bright);
       color: var(--white);
-      border-radius: 28px;
+      border-radius: 6px;
       padding: 65px;
       display: flex;
       justify-content: space-between;
@@ -2895,7 +2891,7 @@ body {
     .gallery-cta h2 {
       position: relative;
       z-index: 1;
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Newsreader', Georgia, serif;
       font-size: clamp(32px, 5vw, 58px);
       line-height: .95;
       letter-spacing: -.045em;
@@ -2906,10 +2902,10 @@ body {
     .gallery-cta a {
       position: relative;
       z-index: 1;
-      background: var(--white);
+      background: var(--paper);
       color: var(--purple);
       padding: 15px 21px;
-      border-radius: 100px;
+      border-radius: 6px;
       font-size: 11px;
       font-weight: 700;
       text-decoration: none;
@@ -2982,7 +2978,7 @@ body {
 
       .gallery-hero {
         margin: 0;
-        border-radius: 0 0 24px 24px;
+        border-radius: 0 0 6px 6px;
         min-height: 68vh;
       }
 
@@ -3016,7 +3012,7 @@ body {
       }
 
       .featured-card {
-        border-radius: 20px;
+        border-radius: 6px;
       }
 
       .featured-image {
@@ -3038,7 +3034,7 @@ body {
 
       .gallery-item {
         margin-bottom: 10px;
-        border-radius: 13px;
+        border-radius: 6px;
       }
 
       .gallery-overlay {
@@ -3065,7 +3061,7 @@ body {
       .gallery-cta {
         margin-top: 70px;
         margin-bottom: 70px;
-        border-radius: 20px;
+        border-radius: 6px;
         padding: 38px 24px;
       }
 
@@ -3154,7 +3150,7 @@ body {
 
     .contact-hero h1 {
       margin: 0;
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Newsreader', Georgia, serif;
       font-size: clamp(44px, 7vw, 84px);
       line-height: .94;
       letter-spacing: -.055em;
@@ -3177,7 +3173,7 @@ body {
     .contact-intro h2 {
       max-width: 760px;
       margin: 0;
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Newsreader', Georgia, serif;
       font-size: clamp(30px, 5vw, 55px);
       line-height: 1.02;
       letter-spacing: -.045em;
@@ -3204,7 +3200,7 @@ body {
       min-height: 190px;
       padding: 28px;
       border: 1px solid var(--line);
-      border-radius: 24px;
+      border-radius: 6px;
       background: rgba(255,255,255,.65);
       transition:
         transform .25s ease,
@@ -3225,7 +3221,7 @@ body {
       align-items: center;
       justify-content: center;
       margin-bottom: 22px;
-      border-radius: 14px;
+      border-radius: 6px;
       background: var(--pale);
       color: var(--purple);
       font-size: 19px;
@@ -3233,7 +3229,7 @@ body {
 
     .contact-card h3 {
       margin: 0 0 8px;
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Newsreader', Georgia, serif;
       font-size: 20px;
     }
 
@@ -3278,7 +3274,7 @@ body {
     .contact-info h2,
     .contact-form-wrap h2 {
       margin: 0;
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Newsreader', Georgia, serif;
       font-size: clamp(30px, 4vw, 46px);
       line-height: 1;
       letter-spacing: -.04em;
@@ -3298,8 +3294,8 @@ body {
       gap: 16px;
       padding: 22px;
       margin-bottom: 15px;
-      border-radius: 20px;
-      background: #fff;
+      border-radius: 6px;
+      background: var(--paper);
       box-shadow: 0 10px 30px rgba(40,2,71,.07);
     }
 
@@ -3310,7 +3306,7 @@ body {
       display: flex;
       align-items: center;
       justify-content: center;
-      border-radius: 12px;
+      border-radius: 6px;
       background: var(--pale);
       color: var(--bright);
     }
@@ -3318,7 +3314,7 @@ body {
     .contact-address strong {
       display: block;
       margin-bottom: 6px;
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Newsreader', Georgia, serif;
       font-size: 14px;
     }
 
@@ -3336,7 +3332,7 @@ body {
       gap: 14px;
       padding: 18px 20px;
       margin-top: 15px;
-      border-radius: 18px;
+      border-radius: 6px;
       background: var(--purple);
       color: #fff;
       text-decoration: none;
@@ -3372,7 +3368,7 @@ body {
     }
 
     .contact-social-card strong {
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Newsreader', Georgia, serif;
       font-size: 14px;
     }
 
@@ -3385,8 +3381,8 @@ body {
 
     .contact-form-wrap {
       padding: 35px;
-      border-radius: 28px;
-      background: #fff;
+      border-radius: 6px;
+      background: var(--paper);
       box-shadow: var(--shadow);
     }
 
@@ -3426,7 +3422,7 @@ body {
       width: 100%;
       box-sizing: border-box;
       border: 1px solid var(--line);
-      border-radius: 12px;
+      border-radius: 6px;
       padding: 13px 14px;
       outline: none;
       background: #faf8fc;
@@ -3456,7 +3452,7 @@ body {
       justify-content: center;
       gap: 10px;
       border: 0;
-      border-radius: 12px;
+      border-radius: 6px;
       padding: 14px 22px;
       background: var(--bright);
       color: #fff;
@@ -3488,7 +3484,7 @@ body {
 
     .map-heading h2 {
       margin: 0;
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Newsreader', Georgia, serif;
       font-size: clamp(30px, 4vw, 48px);
       line-height: 1;
       letter-spacing: -.04em;
@@ -3505,8 +3501,8 @@ body {
     .contact-map {
       width: 100%;
       overflow: hidden;
-      border-radius: 26px;
-      background: #fff;
+      border-radius: 6px;
+      background: var(--paper);
       box-shadow: var(--shadow);
     }
 
@@ -3537,7 +3533,7 @@ body {
       overflow: hidden;
       margin: 0 auto 100px;
       padding: 65px 40px;
-      border-radius: 30px;
+      border-radius: 6px;
       background: var(--purple);
       color: #fff;
       text-align: center;
@@ -3561,7 +3557,7 @@ body {
 
     .contact-cta h2 {
       margin: 0;
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Newsreader', Georgia, serif;
       font-size: clamp(30px, 5vw, 52px);
       line-height: 1;
       letter-spacing: -.04em;
@@ -3580,8 +3576,8 @@ body {
       align-items: center;
       gap: 9px;
       padding: 14px 21px;
-      border-radius: 999px;
-      background: #fff;
+      border-radius: 6px;
+      background: var(--paper);
       color: var(--purple);
       text-decoration: none;
       font-size: 13px;
@@ -3691,7 +3687,7 @@ body {
 
       .contact-form-wrap {
         padding: 25px 20px;
-        border-radius: 22px;
+        border-radius: 6px;
       }
 
       .form-row {
@@ -3710,7 +3706,7 @@ body {
       .contact-cta {
         margin-bottom: 70px;
         padding: 45px 22px;
-        border-radius: 24px;
+        border-radius: 6px;
       }
 
       .social-links {
@@ -3786,7 +3782,7 @@ body {
   padding: 7px 13px;
 
   border: 1px solid rgba(255,255,255,.25);
-  border-radius: 999px;
+  border-radius: 6px;
 
   background: rgba(255,255,255,.08);
 
@@ -3801,7 +3797,7 @@ body {
 
   margin-bottom: 18px;
 
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: clamp(42px, 6vw, 72px);
   font-weight: 700;
   line-height: .98;
@@ -3865,7 +3861,7 @@ body {
 .register-intro h2 {
   color: var(--purple);
 
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: clamp(28px, 4vw, 40px);
   line-height: 1.1;
   letter-spacing: -1px;
@@ -3888,10 +3884,10 @@ body {
 .school-registration-form {
   padding: 45px;
 
-  background: var(--white);
+  background: var(--paper);
 
   border: 1px solid var(--line);
-  border-radius: 24px;
+  border-radius: 6px;
 
   box-shadow: var(--shadow);
 }
@@ -3929,12 +3925,12 @@ body {
   width: 40px;
   height: 40px;
 
-  border-radius: 11px;
+  border-radius: 6px;
 
   background: var(--pale);
   color: var(--bright);
 
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 11px;
   font-weight: 700;
 }
@@ -3944,7 +3940,7 @@ body {
 
   color: var(--purple);
 
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 21px;
   line-height: 1.2;
 }
@@ -4010,9 +4006,9 @@ body {
   width: 100%;
 
   border: 1px solid rgba(40, 2, 71, .13);
-  border-radius: 10px;
+  border-radius: 6px;
 
-  background: #fff;
+  background: var(--paper);
   color: var(--ink);
 
   font-family: 'DM Sans', Verdana, sans-serif;
@@ -4058,7 +4054,7 @@ body {
 .school-registration-form textarea:focus {
   border-color: var(--bright);
 
-  background: #fff;
+  background: var(--paper);
 
   box-shadow:
     0 0 0 3px rgba(140, 3, 252, .08);
@@ -4096,9 +4092,9 @@ body {
   padding: 12px 17px;
 
   border: 1px solid rgba(40, 2, 71, .12);
-  border-radius: 10px;
+  border-radius: 6px;
 
-  background: #fff;
+  background: var(--paper);
 
   color: var(--purple) !important;
 
@@ -4134,7 +4130,7 @@ body {
   background: #fcfaff;
 
   border: 1px solid rgba(40, 2, 71, .08);
-  border-radius: 18px;
+  border-radius: 6px;
 }
 
 .parent-card + .parent-card {
@@ -4157,7 +4153,7 @@ body {
   width: 38px;
   height: 38px;
 
-  border-radius: 10px;
+  border-radius: 6px;
 
   background: var(--pale);
   color: var(--bright);
@@ -4170,7 +4166,7 @@ body {
 
   color: var(--purple);
 
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 15px;
 }
 
@@ -4191,7 +4187,7 @@ body {
   background: rgba(239, 226, 250, .38);
 
   border: 1px solid rgba(40, 2, 71, .07);
-  border-radius: 13px;
+  border-radius: 6px;
 }
 
 .question-block .question-title {
@@ -4215,7 +4211,7 @@ body {
   padding: 22px;
 
   border: 1px solid rgba(140, 3, 252, .13);
-  border-radius: 16px;
+  border-radius: 6px;
 
   background:
     linear-gradient(
@@ -4234,9 +4230,9 @@ body {
   width: 38px;
   height: 38px;
 
-  border-radius: 10px;
+  border-radius: 6px;
 
-  background: var(--white);
+  background: var(--paper);
   color: var(--bright);
 
   font-size: 13px;
@@ -4247,7 +4243,7 @@ body {
 
   color: var(--purple);
 
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 15px;
 }
 
@@ -4310,12 +4306,12 @@ body {
   padding: 15px 25px;
 
   border: 0;
-  border-radius: 10px;
+  border-radius: 6px;
 
   background: var(--bright);
   color: var(--white);
 
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 12px;
   font-weight: 700;
 
@@ -4415,7 +4411,7 @@ body {
 
   .school-registration-form {
     padding: 28px 20px;
-    border-radius: 18px;
+    border-radius: 6px;
   }
 
   .form-grid {
@@ -4505,7 +4501,7 @@ body {
 
   .parent-card {
     padding: 17px;
-    border-radius: 14px;
+    border-radius: 6px;
   }
 
   .choice {
@@ -4541,7 +4537,7 @@ body {
   align-items: flex-end;
   overflow: hidden;
   isolation: isolate;
-  border-radius: 0 0 34px 34px;
+  border-radius: 0 0 6px 6px;
 }
 
 .facilities-hero-image {
@@ -4579,7 +4575,7 @@ body {
   margin-bottom: 20px;
   padding: 8px 14px;
   border: 1px solid rgba(255,255,255,.25);
-  border-radius: 999px;
+  border-radius: 6px;
   background: rgba(255,255,255,.08);
   backdrop-filter: blur(10px);
   font-size: 10px;
@@ -4591,7 +4587,7 @@ body {
 .facilities-hero h1 {
   max-width: 760px;
   margin-bottom: 22px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: clamp(48px, 7vw, 82px);
   font-weight: 700;
   line-height: .97;
@@ -4617,7 +4613,7 @@ body {
   gap: 12px;
   padding: 14px 19px;
   border: 1px solid rgba(255,255,255,.2);
-  border-radius: 10px;
+  border-radius: 6px;
   background: rgba(255,255,255,.1);
   color: var(--white);
   font-size: 11px;
@@ -4627,7 +4623,7 @@ body {
 }
 
 .facilities-hero-btn:hover {
-  background: var(--white);
+  background: var(--paper);
   color: var(--purple);
   transform: translateY(-2px);
 }
@@ -4664,7 +4660,7 @@ body {
   max-width: 720px;
   margin-bottom: 22px;
   color: var(--purple);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: clamp(35px, 5vw, 58px);
   line-height: 1;
   letter-spacing: -2px;
@@ -4711,7 +4707,7 @@ body {
   position: relative;
   min-height: 480px;
   overflow: hidden;
-  border-radius: 28px;
+  border-radius: 6px;
   background: var(--purple);
   box-shadow: 0 25px 60px rgba(40,2,71,.16);
 }
@@ -4751,10 +4747,10 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 12px;
+  border-radius: 6px;
   background: rgba(255,255,255,.9);
   color: var(--bright);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 11px;
   font-weight: 700;
 }
@@ -4776,7 +4772,7 @@ body {
 .facility-feature-content h2 {
   margin-bottom: 20px;
   color: var(--purple);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: clamp(36px, 4.5vw, 55px);
   line-height: 1;
   letter-spacing: -2px;
@@ -4810,7 +4806,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 9px;
+  border-radius: 6px;
   background: var(--pale);
   color: var(--bright);
   font-size: 11px;
@@ -4836,7 +4832,7 @@ body {
 
 .learning-resources-heading h2 {
   color: var(--white);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: clamp(40px, 5vw, 62px);
   line-height: .98;
   letter-spacing: -2px;
@@ -4864,7 +4860,7 @@ body {
   position: relative;
   min-height: 270px;
   overflow: hidden;
-  border-radius: 20px;
+  border-radius: 6px;
   background: #160027;
 }
 
@@ -4916,7 +4912,7 @@ body {
 
 .resource-card-overlay h3 {
   margin-bottom: 7px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 20px;
 }
 
@@ -4947,7 +4943,7 @@ body {
 
 .gallery-heading h2 {
   color: var(--purple);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: clamp(40px, 5vw, 62px);
   line-height: .98;
   letter-spacing: -2px;
@@ -4978,7 +4974,7 @@ body {
   min-height: 220px;
   padding: 0;
   border: 0;
-  border-radius: 16px;
+  border-radius: 6px;
   overflow: hidden;
   background: var(--purple);
   cursor: pointer;
@@ -5037,8 +5033,8 @@ body {
   justify-content: space-between;
   gap: 40px;
   padding: 55px 60px;
-  border-radius: 25px;
-  background: var(--white);
+  border-radius: 6px;
+  background: var(--paper);
   box-shadow: var(--shadow);
 }
 
@@ -5054,7 +5050,7 @@ body {
 
 .facilities-cta-inner h2 {
   color: var(--purple);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: clamp(30px, 4vw, 48px);
   line-height: 1;
   letter-spacing: -1.5px;
@@ -5070,10 +5066,10 @@ body {
   gap: 12px;
   flex: 0 0 auto;
   padding: 15px 21px;
-  border-radius: 10px;
+  border-radius: 6px;
   background: var(--bright);
   color: var(--white);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Newsreader', Georgia, serif;
   font-size: 11px;
   font-weight: 700;
   transition: .25s ease;
@@ -5115,7 +5111,7 @@ body {
   max-width: min(1100px, 92vw);
   max-height: 86vh;
   object-fit: contain;
-  border-radius: 12px;
+  border-radius: 6px;
   box-shadow: 0 25px 80px rgba(0,0,0,.4);
   transform: scale(.96);
   transition: transform .25s ease;
@@ -5132,7 +5128,7 @@ body {
   width: 44px;
   height: 44px;
   border: 1px solid rgba(255,255,255,.15);
-  border-radius: 12px;
+  border-radius: 6px;
   background: rgba(255,255,255,.1);
   color: var(--white);
   cursor: pointer;
@@ -5140,7 +5136,7 @@ body {
 }
 
 .lightbox-close:hover {
-  background: var(--white);
+  background: var(--paper);
   color: var(--purple);
 }
 
@@ -5252,7 +5248,7 @@ body.lightbox-open {
     min-height: 590px;
     margin: -94px 0 0;
     padding: 190px 0 55px;
-    border-radius: 0 0 24px 24px;
+    border-radius: 0 0 6px 6px;
   }
 
   .facilities-hero-content {
@@ -5288,7 +5284,7 @@ body.lightbox-open {
 
   .facility-feature-image {
     min-height: 360px;
-    border-radius: 20px;
+    border-radius: 6px;
   }
 
   .facility-feature-image img {
@@ -5343,7 +5339,7 @@ body.lightbox-open {
 
   .gallery-item {
     min-height: 170px;
-    border-radius: 11px;
+    border-radius: 6px;
   }
 
   .gallery-item-large {
@@ -5367,7 +5363,7 @@ body.lightbox-open {
   .facilities-cta-inner {
     display: block;
     padding: 35px 25px;
-    border-radius: 20px;
+    border-radius: 6px;
   }
 
   .facilities-cta-inner h2 {
