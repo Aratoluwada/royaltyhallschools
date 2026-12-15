@@ -1,0 +1,345 @@
+/* =========================================================
+   Royalty Hall Schools: refinement layer
+   Loaded after style.css on every page.
+   Palette is taken from the school crest: gold, white and
+   charcoal, with the existing purple kept as the primary.
+   ========================================================= */
+
+:root {
+  --purple: #280247;
+  --ink: #1d0a30;
+  --bright: #5f1fa8;
+  --gold: #d9a62e;
+  --gold-deep: #7a5609;
+  --lavender: #efe8f4;
+  --pale: #e4d9ee;
+  --paper: #faf7fc;
+  --muted: #5d5069;
+  --line: rgba(40, 2, 71, .18);
+  --shadow: none;
+  --radius: 6px;
+  --head: 'Newsreader', Georgia, serif;
+}
+
+/* ---------- Base ---------- */
+
+body {
+  background: var(--lavender);
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--head);
+  font-weight: 600;
+  letter-spacing: -.01em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+h1 { font-size: clamp(2.6rem, 5.4vw, 4.4rem); }
+h2 { font-size: clamp(2rem, 3.6vw, 3rem); }
+h3 { font-size: clamp(1.25rem, 1.8vw, 1.5rem); }
+
+p { max-width: 62ch; }
+
+/* One accent colour for words inside headings was a tell: headings read as one voice. */
+h1 span, h2 span, h3 span {
+  color: inherit !important;
+  background: none !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+
+/* Flat surfaces: structure comes from borders, not shadows. */
+*, *::before, *::after { box-shadow: none !important; text-shadow: none !important; }
+
+/* No lift-on-hover movement anywhere; colour changes only. */
+a:hover, button:hover, article:hover, div:hover, li:hover, img:hover, figure:hover {
+  transform: none !important;
+}
+
+.reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ---------- Labels above headings ---------- */
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font: 600 .9rem/1.2 'DM Sans', sans-serif;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--gold-deep);
+  background: none;
+  padding: 0;
+  border: 0;
+}
+.eyebrow::before { content: ''; width: 28px; height: 2px; background: var(--gold); }
+.eyebrow i { display: none; }
+.eyebrow.light { color: var(--gold); }
+
+/* ---------- Navigation ---------- */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  height: 72px;
+  padding: 0 max(24px, calc((100% - 1180px) / 2));
+  background: var(--paper);
+  border-radius: 0;
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: none;
+}
+.brand { font-family: var(--head); font-size: 1.15rem; font-weight: 700; }
+.brand img { border-radius: 50%; }
+.nav-links { gap: 26px; font-size: .95rem; }
+.nav-links a:not(.register-btn) { padding: 6px 0; border-bottom: 2px solid transparent; }
+.nav-links a:not(.register-btn):hover,
+.nav-links a.active { color: var(--purple); border-bottom-color: var(--gold); }
+.nav-links i { display: none; }
+
+.register-btn {
+  background: var(--gold) !important;
+  color: var(--purple) !important;
+  border-radius: var(--radius);
+  padding: 11px 22px;
+  font-weight: 700;
+}
+.register-btn:hover { background: var(--purple) !important; color: var(--paper) !important; }
+
+/* ---------- Buttons ---------- */
+
+.btn { border-radius: var(--radius); font-weight: 700; }
+.btn i { display: none; }
+.btn-primary { background: var(--purple); color: var(--paper); border: 2px solid var(--purple); }
+.btn-primary:hover { background: var(--bright); border-color: var(--bright); }
+.btn-secondary { background: transparent; color: var(--purple); border: 2px solid var(--purple); }
+.btn-secondary:hover { background: var(--purple); color: var(--paper); }
+.btn-white { background: var(--gold); color: var(--purple); border: 2px solid var(--gold); }
+.btn-white:hover { background: transparent; color: var(--gold); }
+.text-link { color: var(--purple); font-weight: 700; border-bottom: 2px solid var(--gold); padding-bottom: 2px; }
+.text-link i { display: none; }
+
+/* ---------- Homepage hero ---------- */
+
+.hero { min-height: 0; padding-top: 72px; padding-bottom: 72px; gap: 64px; align-items: stretch; }
+.hero-copy { align-self: center; }
+.hero-copy h1 { margin: 18px 0 22px; }
+.hero-copy > p { font-size: 1.15rem; color: var(--muted); }
+.hero-note { display: none; }
+.hero-actions { margin-top: 30px; }
+
+.hero-card, .premium-carousel {
+  border-radius: var(--radius) !important;
+  transform: none !important;
+  border: 1px solid var(--line);
+  min-height: 520px;
+  height: 100%;
+}
+.floating-card { display: none; }
+.carousel-topline span:first-child { font-size: .85rem; letter-spacing: .02em; text-transform: none; }
+.carousel-btn { border-radius: var(--radius); background: var(--paper); color: var(--purple); border: 0; }
+
+/* One entrance on load, nothing scroll-triggered. */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-copy > * { animation: rise .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .hero-copy > *:nth-child(2) { animation-delay: .08s; }
+  .hero-copy > *:nth-child(3) { animation-delay: .16s; }
+  .hero-copy > *:nth-child(4) { animation-delay: .24s; }
+  @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+}
+
+/* The original keyframe holds the hero and campus photo at a tilt. */
+.hero-visual, .hero-card, .premium-carousel, .campus-image { animation: none !important; transform: none !important; }
+
+/* ---------- Stats: a quiet ruled row, not a dark band ---------- */
+
+.stats {
+  background: none;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  padding: 36px 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+}
+.stats > div { padding: 0 28px; border-left: 1px solid var(--line); border-right: 0; }
+.stats > div:first-child { border-left: 0; padding-left: 0; }
+.stats > div:nth-child(n+4) { display: none; }
+.stats strong { font-family: var(--head); font-size: clamp(2.4rem, 4vw, 3.4rem); color: var(--purple); font-weight: 600; }
+.stats span:not(.counter) { color: var(--muted); font-size: 1rem; margin-top: 8px; }
+.stats .counter { color: var(--purple) !important; font-weight: 600 !important; }
+
+/* ---------- Section headings: left aligned ---------- */
+
+.section-heading, .section-heading.centered { text-align: left; margin-inline: 0; max-width: 720px; }
+.section-heading h2 { margin: 14px 0 12px; }
+.section-heading p { color: var(--muted); }
+
+/* ---------- Feature cards: one large, two stacked ---------- */
+
+.image-excellence-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  grid-template-rows: repeat(2, minmax(250px, 1fr));
+  gap: 20px;
+}
+.image-excellence-grid .feature-card:first-child { grid-row: 1 / span 2; }
+.image-feature-card { border-radius: var(--radius); min-height: 250px; border: 1px solid var(--line); }
+.feature-number, .feature-icon, .image-excellence-grid .feature-icon { display: none !important; }
+.feature-card-content h3 { font-size: 1.6rem; }
+.image-excellence-grid .feature-card:first-child h3 { font-size: 2.1rem; }
+.image-excellence-grid .feature-card:first-child p { font-size: 1.05rem; }
+
+/* ---------- Why RHS ---------- */
+
+.why { background: none; border: 0; padding: 0; border-radius: 0; }
+.why-grid { gap: 0 36px; }
+.why-grid article {
+  background: none;
+  border: 0;
+  border-top: 2px solid var(--purple);
+  border-radius: 0;
+  padding: 20px 0 28px;
+}
+.why-grid article > span { display: none; }
+.why-grid article > i { color: var(--gold-deep); font-size: 1.1rem; margin-bottom: 10px; }
+.why-grid article p { color: var(--muted); }
+
+/* ---------- Campus block ---------- */
+
+.campus-image img { border-radius: var(--radius) !important; }
+.check-list { border-top: 1px solid var(--line); margin: 24px 0 30px; }
+.check-list > div { padding: 14px 0; border-bottom: 1px solid var(--line); gap: 0; }
+.check-list > div i { display: none; }
+.check-list > div span { font-weight: 600; }
+
+/* ---------- Pathways ---------- */
+
+.pathway-grid article {
+  background: none;
+  border: 0;
+  border-top: 2px solid var(--gold);
+  border-radius: 0;
+  padding: 20px 0 8px;
+  min-height: 0;
+}
+.pathway-grid article i { display: none; }
+
+/* ---------- Call to action ---------- */
+
+.admissions-inner { background: var(--purple); border-radius: var(--radius); }
+.admissions-inner h2 { color: var(--paper); }
+.admissions-inner p { color: var(--pale); }
+.admissions-inner::before, .admissions-inner::after { display: none; }
+
+/* ---------- Footer ---------- */
+
+.footer { background: var(--paper); border-top: 1px solid var(--line); margin-top: 72px; }
+.footer-main h4 { font-family: var(--head); font-size: 1.1rem; }
+.footer a { color: var(--ink); }
+.footer a:hover { color: var(--bright); }
+.social-links a { border-radius: var(--radius); background: var(--pale); color: var(--purple); }
+.social-links a:hover { background: var(--purple); color: var(--paper); }
+.footer-bottom { color: var(--muted); }
+.footer-bottom a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; margin-left: 18px; }
+
+/* ---------- Surfaces and forms (inner pages) ---------- */
+
+input, select, textarea {
+  background: var(--paper) !important;
+  border: 1px solid rgba(40, 2, 71, .4) !important;
+  border-radius: var(--radius) !important;
+  color: var(--ink);
+}
+input:focus, select:focus, textarea:focus { outline: 3px solid var(--gold); outline-offset: 1px; border-color: var(--purple) !important; }
+label { font-weight: 600; }
+
+/* ---------- Skeleton loaders for images ---------- */
+
+img:not(.is-loaded):not([src$="rhs_logo.jpg"]) {
+  background: linear-gradient(100deg, var(--pale) 30%, var(--lavender) 50%, var(--pale) 70%);
+  background-size: 220% 100%;
+  animation: skeleton 1.6s ease-in-out infinite;
+}
+img.is-loaded { animation: none; background: none; }
+@keyframes skeleton { from { background-position: 120% 0; } to { background-position: -120% 0; } }
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; padding-top: 40px; gap: 36px; }
+  .hero-card, .premium-carousel { min-height: 380px; }
+  .image-excellence-grid { grid-template-columns: 1fr; grid-template-rows: none; }
+  .image-excellence-grid .feature-card:first-child { grid-row: auto; min-height: 340px; }
+  .stats { grid-template-columns: 1fr; padding: 8px 0; }
+  .stats > div { padding: 18px 0; border-left: 0; border-top: 1px solid var(--line); }
+  .stats > div:first-child { border-top: 0; }
+  .navbar { padding: 0 18px; }
+  .nav-links.open { background: var(--paper); border-bottom: 1px solid var(--line); border-radius: 0; }
+  .menu-toggle { border-radius: var(--radius); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* ---------- Labels that use their own class names ---------- */
+
+.about-hero-content .eyebrow, .contact-kicker, .contact-social-card span, .facilities-cta-inner > div > span,
+.facilities-intro-label, .facilities-tag, .facility-eyebrow, .featured-info small, .featured-tag,
+.gallery-eyebrow, .gallery-intro-label, .gallery-overlay-content span, .management-philosophy cite,
+.register-tag, .section-label, .management-role {
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+}
+
+/* ---------- About page ---------- */
+
+.core-values { width: min(1180px, calc(100% - 60px)); max-width: none; margin-inline: auto; padding-top: 72px; padding-bottom: 72px; }
+.core-values .section-heading { margin-left: 0; margin-right: 0; text-align: left; }
+.value-number { display: none; }
+.curriculum-item > span { display: none; }
+.about-philosophy::before, .about-philosophy::after { display: none !important; }
+.about-philosophy { border-radius: var(--radius); }
+
+.environment-grid { gap: 0 36px; }
+.environment-card {
+  background: none;
+  border: 0;
+  border-top: 2px solid var(--gold);
+  border-radius: 0;
+  padding: 20px 0 8px;
+}
+.environment-card > i { display: none; }
+
+/* Call-to-action bands: the button always reads against purple. */
+[class$="-cta"] .btn-primary, .about-cta .btn { background: var(--gold); border-color: var(--gold); color: var(--purple); }
+[class$="-cta"] .btn-primary:hover, .about-cta .btn:hover { background: transparent; color: var(--gold); }
+[class$="-cta"]::before, [class$="-cta"]::after { display: none !important; }
+
+/* ---------- Legal pages and footer links ---------- */
+
+.legal { padding: 64px 0 24px; max-width: 760px; margin-inline: 0 auto; }
+.legal { width: min(1180px, calc(100% - 60px)); }
+.legal > * { max-width: 68ch; }
+.legal h1 { margin-bottom: 8px; }
+.legal h2 { font-size: 1.5rem; margin: 40px 0 10px; }
+.legal p { margin: 0 0 14px; color: var(--ink); line-height: 1.75; }
+.legal-date { color: var(--muted) !important; font-size: .95rem; }
+.legal a { color: var(--bright); text-decoration: underline; text-underline-offset: 3px; }
+
+.footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
+.footer-legal { display: inline-flex; gap: 20px; }
+.footer-legal a { margin: 0; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+.footer-legal a:hover { color: var(--bright); }
