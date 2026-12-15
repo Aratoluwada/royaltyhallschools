@@ -3,9 +3,9 @@
 :root {
   --purple: #280247;
   --bright: #8c03fc;
-  --lavender: #d3bde6;
+  --lavender: #f7f4fa;
   --pale: #efe2fa;
-  --white: #fff;
+  --white: #fdfcfe;
   --ink: #19002c;
   --muted: #6c6175;
   --line: rgba(40,2,71,.13);
@@ -211,7 +211,7 @@ img {
 }
 
 .btn-secondary {
-  background: #fff;
+  background: var(--white);
   color: var(--purple);
   box-shadow: 0 8px 18px rgba(40,2,71,.12)
 }
@@ -391,7 +391,7 @@ img {
 }
 
 .carousel-btn:hover {
-  background: #fff;
+  background: var(--white);
   color: var(--purple);
   transform: translateY(-2px)
 }
@@ -407,7 +407,7 @@ img {
   display: block;
   width: 0;
   height: 100%;
-  background: #fff;
+  background: var(--white);
   transform-origin: left;
   transition: width 4.5s linear
 }
@@ -551,7 +551,7 @@ img {
 }
 
 .light-card {
-  background: #fff
+  background: var(--white)
 }
 
 .purple-card {
@@ -564,7 +564,7 @@ img {
 }
 
 .why {
-  background: #fff;
+  background: var(--white);
   border-radius: 30px;
   padding: 80px;
   display: grid;
@@ -697,7 +697,7 @@ img {
 }
 
 .pathway-grid article {
-  background: #fff;
+  background: var(--white);
   padding: 30px 24px;
   border-radius: 18px;
   min-height: 220px;
@@ -776,7 +776,7 @@ img {
 }
 
 .btn-white {
-  background: #fff;
+  background: var(--white);
   color: var(--purple);
   white-space: nowrap
 }
@@ -787,7 +787,7 @@ img {
 }
 
 .footer {
-  background: #fff;
+  background: var(--white);
   padding-top: 65px
 }
 
@@ -888,7 +888,7 @@ img {
     top: 66px;
     left: 0;
     right: 0;
-    background: #fff;
+    background: var(--white);
     border-radius: 16px;
     padding: 15px;
     display: none;
@@ -1469,7 +1469,7 @@ img {
 }
 
 .mv-card.vision-card {
-  background: #fff;
+  background: var(--white);
   border: 1px solid rgba(40,2,71,.08);
 }
 
@@ -1515,7 +1515,7 @@ img {
   min-height: 245px;
   overflow: hidden;
   border-radius: 22px;
-  background: #fff;
+  background: var(--white);
   border: 1px solid rgba(40,2,71,.08);
   transition: .3s ease;
 }
@@ -3299,7 +3299,7 @@ body {
       padding: 22px;
       margin-bottom: 15px;
       border-radius: 20px;
-      background: #fff;
+      background: var(--white);
       box-shadow: 0 10px 30px rgba(40,2,71,.07);
     }
 
@@ -3386,7 +3386,7 @@ body {
     .contact-form-wrap {
       padding: 35px;
       border-radius: 28px;
-      background: #fff;
+      background: var(--white);
       box-shadow: var(--shadow);
     }
 
@@ -3506,7 +3506,7 @@ body {
       width: 100%;
       overflow: hidden;
       border-radius: 26px;
-      background: #fff;
+      background: var(--white);
       box-shadow: var(--shadow);
     }
 
@@ -3581,7 +3581,7 @@ body {
       gap: 9px;
       padding: 14px 21px;
       border-radius: 999px;
-      background: #fff;
+      background: var(--white);
       color: var(--purple);
       text-decoration: none;
       font-size: 13px;
@@ -4012,7 +4012,7 @@ body {
   border: 1px solid rgba(40, 2, 71, .13);
   border-radius: 10px;
 
-  background: #fff;
+  background: var(--white);
   color: var(--ink);
 
   font-family: 'DM Sans', Verdana, sans-serif;
@@ -4058,7 +4058,7 @@ body {
 .school-registration-form textarea:focus {
   border-color: var(--bright);
 
-  background: #fff;
+  background: var(--white);
 
   box-shadow:
     0 0 0 3px rgba(140, 3, 252, .08);
@@ -4098,7 +4098,7 @@ body {
   border: 1px solid rgba(40, 2, 71, .12);
   border-radius: 10px;
 
-  background: #fff;
+  background: var(--white);
 
   color: var(--purple) !important;
 
@@ -5389,4 +5389,16 @@ body.lightbox-open {
     right: 15px;
   }
 
+}
+
+/* Footer credit */
+.footer-bottom a.footer-credit {
+  color: var(--purple);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px
+}
+
+.footer-bottom a.footer-credit:hover {
+  color: var(--bright)
 }
