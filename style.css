@@ -561,22 +561,27 @@ img {
   color: #f2dfff
 }
 
-.why {
-  background: var(--paper);
-  border-radius: 6px;
-  padding: 80px;
-  display: grid;
-  grid-template-columns: .75fr 1.25fr;
-  gap: 70px;
-  box-shadow: var(--shadow);
+.why-section {
   margin-bottom: 130px
+}
+
+.why-intro {
+  max-width: 760px;
+  margin-bottom: 38px
 }
 
 .why-intro p {
   line-height: 1.75;
   color: var(--muted);
   margin: 20px 0 25px;
-  max-width: 360px
+  max-width: 560px
+}
+
+.why-panel {
+  padding: 55px;
+  background: var(--paper);
+  border-radius: 6px;
+  box-shadow: var(--shadow)
 }
 
 .text-link {
@@ -927,10 +932,8 @@ img {
   .excellence-grid {
     grid-template-columns: 1fr
   }
-  .why {
-    grid-template-columns: 1fr;
-    padding: 45px;
-    gap: 40px
+  .why-panel {
+    padding: 45px
   }
   .campus {
     grid-template-columns: 1fr;
@@ -994,9 +997,12 @@ img {
   .excellence {
     padding: 90px 0
   }
-  .why {
-    margin-bottom: 90px;
-    padding: 30px
+  .why-section {
+    margin-bottom: 90px
+  }
+
+  .why-panel {
+    padding: 30px 22px
   }
   .why-grid {
     grid-template-columns: 1fr
