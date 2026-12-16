@@ -5,6 +5,7 @@
   --bright: #8c03fc;
   --lavender: #f7f4fa;
   --pale: #efe2fa;
+  --leaf: #3e9b5a;
   --white: #fdfcfe;
   --ink: #19002c;
   --muted: #6c6175;
@@ -5457,4 +5458,34 @@ body.lightbox-open {
   .footer-main > div:last-child {
     grid-column: 1/-1
   }
+}
+
+
+/* Leaf green accent, used sparingly */
+.register-btn {
+  background: var(--leaf);
+  color: var(--purple) !important
+}
+
+.register-btn:hover {
+  background: var(--purple) !important;
+  color: var(--white) !important
+}
+
+.stats div {
+  border-right-color: var(--leaf)
+}
+
+.eyebrow i,
+.hero-note i {
+  color: var(--leaf)
+}
+
+.social-links a:hover {
+  background: var(--leaf);
+  color: var(--white)
+}
+
+.footer-main .footer-lines i {
+  color: var(--leaf)
 }
