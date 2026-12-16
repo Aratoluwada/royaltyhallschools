@@ -5489,3 +5489,125 @@ body.lightbox-open {
 .footer-main .footer-lines i {
   color: var(--leaf)
 }
+
+
+/* Homepage: dots instead of check marks */
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--leaf)
+}
+
+.check-list div {
+  gap: 14px
+}
+
+/* Why choose RHS: ruled list instead of cards */
+.why-grid {
+  grid-template-columns: 1fr;
+  gap: 0
+}
+
+.why-grid article {
+  position: relative;
+  padding: 28px 0 28px 34px;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  transition: none
+}
+
+.why-grid article:last-child {
+  border-bottom: 1px solid var(--line)
+}
+
+.why-grid article:hover {
+  border-color: var(--line);
+  transform: none
+}
+
+.why-grid article::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 40px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--leaf)
+}
+
+.why-grid h3 {
+  font-size: clamp(20px, 2vw, 26px);
+  line-height: 1.3;
+  margin-bottom: 8px
+}
+
+.why-grid p {
+  font-size: 14px;
+  max-width: 46ch
+}
+
+/* A complete experience: three steps on one path */
+.pathway-grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  margin-top: 64px
+}
+
+.pathway-grid article {
+  position: relative;
+  min-height: 0;
+  padding: 34px 48px 0 0;
+  background: none;
+  border-top: 2px solid var(--purple);
+  border-radius: 0;
+  transition: none
+}
+
+.pathway-grid article::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: 0;
+  width: 18px;
+  height: 18px;
+  box-sizing: border-box;
+  border: 4px solid var(--lavender);
+  border-radius: 50%;
+  background: var(--leaf)
+}
+
+.pathway-grid article:hover {
+  background: none;
+  color: inherit;
+  transform: none
+}
+
+.pathway-grid h3 {
+  font-size: clamp(28px, 3.4vw, 44px);
+  line-height: 1.1;
+  margin-bottom: 14px
+}
+
+.pathway-grid p,
+.pathway-grid article:hover p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted);
+  max-width: 34ch
+}
+
+@media (max-width: 900px) {
+  .pathway-grid {
+    grid-template-columns: 1fr;
+    gap: 44px
+  }
+
+  .pathway-grid article {
+    padding-right: 0
+  }
+}
