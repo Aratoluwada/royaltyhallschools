@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&display=swap');
 
 :root {
   --purple: #280247;
@@ -24,7 +24,7 @@ html {
 }
 
 body {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   background: var(--lavender);
   color: var(--purple);
   overflow-x: hidden
@@ -65,7 +65,7 @@ img {
   display: flex;
   align-items: center;
   gap: 11px;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-weight: 700;
   color: var(--purple)
 }
@@ -157,7 +157,7 @@ img {
 }
 
 .hero h1 {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: clamp(45px,5.2vw,72px);
   line-height: 1.01;
   letter-spacing: -1px;
@@ -309,7 +309,7 @@ img {
   display: flex;
   align-items: center;
   gap: 7px;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 11px;
   letter-spacing: 0
 }
@@ -481,7 +481,7 @@ img {
 .campus h2,
 .pathways h2,
 .admissions h2 {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: clamp(35px,4vw,53px);
   line-height: 1.08;
   letter-spacing: -.8px
@@ -523,7 +523,7 @@ img {
 }
 
 .feature-card h3 {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 22px;
   margin-bottom: 10px
 }
@@ -537,7 +537,7 @@ img {
   position: absolute;
   top: 23px;
   right: 25px;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 12px;
   opacity: .5
 }
@@ -622,7 +622,7 @@ img {
 }
 
 .why-grid h3 {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 17px;
   margin-bottom: 8px
 }
@@ -718,7 +718,7 @@ img {
 }
 
 .pathway-grid h3 {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 20px;
   margin-bottom: 8px
 }
@@ -813,7 +813,7 @@ img {
 }
 
 .footer-main h4 {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 14px;
   margin-bottom: 18px
 }
@@ -1160,7 +1160,7 @@ img {
   right: 22px;
 
   color: #fff;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 12px;
   font-weight: 700;
 
@@ -1201,7 +1201,7 @@ img {
 
   color: #fff;
 
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 21px;
   line-height: 1.15;
 }
@@ -1267,7 +1267,7 @@ img {
 
 .about-hero-content h1 {
   margin: 18px 0 22px;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: clamp(48px, 6vw, 78px);
   line-height: .98;
   letter-spacing: -1px;
@@ -1337,7 +1337,7 @@ img {
 }
 
 .about-image-label strong {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 20px;
 }
 
@@ -1355,7 +1355,7 @@ img {
 
 .section-heading h2 {
   margin-top: 12px;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: clamp(36px, 5vw, 58px);
   line-height: 1;
   letter-spacing: -.8px;
@@ -1381,7 +1381,7 @@ img {
 .history-year strong {
   display: block;
   color: var(--bright);
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: clamp(60px, 8vw, 100px);
   line-height: .9;
 }
@@ -1440,7 +1440,7 @@ img {
 .philosophy-inner blockquote {
   max-width: 850px;
   margin: 25px auto;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: clamp(30px, 5vw, 55px);
   line-height: 1.08;
   letter-spacing: -.8px;
@@ -1487,7 +1487,7 @@ img {
 
 .mv-card h2 {
   margin: 14px 0;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 30px;
 }
 
@@ -1548,7 +1548,7 @@ img {
 
 .value-card h3 {
   margin-bottom: 10px;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 20px;
 }
 
@@ -1595,7 +1595,7 @@ img {
 
 .academic-content h2 {
   margin: 15px 0 20px;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: clamp(35px, 5vw, 55px);
   line-height: 1;
   letter-spacing: -.8px;
@@ -1636,7 +1636,7 @@ img {
 .curriculum-item strong {
   display: block;
   margin-bottom: 4px;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
 }
 
 .curriculum-item p {
@@ -1673,7 +1673,7 @@ img {
 
 .environment-card h3 {
   margin-bottom: 10px;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 20px;
 }
 
@@ -1701,7 +1701,7 @@ img {
 
 .about-cta h2 {
   margin: 12px 0;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: clamp(35px, 5vw, 55px);
   line-height: 1;
   letter-spacing: -.8px;
@@ -2391,7 +2391,7 @@ body {
     }
 
     .gallery-hero h1 {
-      font-family: 'Poppins', sans-serif;
+      font-family: 'Geist', sans-serif;
       font-size: clamp(52px, 8vw, 105px);
       line-height: .9;
       letter-spacing: -.025em;
@@ -2416,7 +2416,7 @@ body {
       bottom: 55px;
       z-index: 2;
       color: rgba(255,255,255,.16);
-      font-family: 'Poppins', sans-serif;
+      font-family: 'Geist', sans-serif;
       font-size: clamp(80px, 14vw, 190px);
       font-weight: 700;
       line-height: .7;
@@ -2448,7 +2448,7 @@ body {
     }
 
     .gallery-intro h2 {
-      font-family: 'Poppins', sans-serif;
+      font-family: 'Geist', sans-serif;
       font-size: clamp(35px, 5vw, 62px);
       line-height: 1;
       letter-spacing: -.02em;
@@ -2609,7 +2609,7 @@ body {
     }
 
     .featured-info h3 {
-      font-family: 'Poppins', sans-serif;
+      font-family: 'Geist', sans-serif;
       font-size: clamp(30px, 4vw, 48px);
       line-height: 1;
       letter-spacing: -.02em;
@@ -2655,7 +2655,7 @@ body {
     }
 
     .gallery-section-heading h2 {
-      font-family: 'Poppins', sans-serif;
+      font-family: 'Geist', sans-serif;
       font-size: clamp(30px, 4vw, 48px);
       line-height: 1;
       letter-spacing: -.02em;
@@ -2749,7 +2749,7 @@ body {
     }
 
     .gallery-overlay-content strong {
-      font-family: 'Poppins', sans-serif;
+      font-family: 'Geist', sans-serif;
       font-size: 18px;
     }
 
@@ -2896,7 +2896,7 @@ body {
     .gallery-cta h2 {
       position: relative;
       z-index: 1;
-      font-family: 'Poppins', sans-serif;
+      font-family: 'Geist', sans-serif;
       font-size: clamp(32px, 5vw, 58px);
       line-height: .95;
       letter-spacing: -.02em;
@@ -3155,7 +3155,7 @@ body {
 
     .contact-hero h1 {
       margin: 0;
-      font-family: 'Poppins', sans-serif;
+      font-family: 'Geist', sans-serif;
       font-size: clamp(44px, 7vw, 84px);
       line-height: .94;
       letter-spacing: -.025em;
@@ -3178,7 +3178,7 @@ body {
     .contact-intro h2 {
       max-width: 760px;
       margin: 0;
-      font-family: 'Poppins', sans-serif;
+      font-family: 'Geist', sans-serif;
       font-size: clamp(30px, 5vw, 55px);
       line-height: 1.02;
       letter-spacing: -.02em;
@@ -3234,7 +3234,7 @@ body {
 
     .contact-card h3 {
       margin: 0 0 8px;
-      font-family: 'Poppins', sans-serif;
+      font-family: 'Geist', sans-serif;
       font-size: 20px;
     }
 
@@ -3279,7 +3279,7 @@ body {
     .contact-info h2,
     .contact-form-wrap h2 {
       margin: 0;
-      font-family: 'Poppins', sans-serif;
+      font-family: 'Geist', sans-serif;
       font-size: clamp(30px, 4vw, 46px);
       line-height: 1;
       letter-spacing: -.02em;
@@ -3319,7 +3319,7 @@ body {
     .contact-address strong {
       display: block;
       margin-bottom: 6px;
-      font-family: 'Poppins', sans-serif;
+      font-family: 'Geist', sans-serif;
       font-size: 14px;
     }
 
@@ -3373,7 +3373,7 @@ body {
     }
 
     .contact-social-card strong {
-      font-family: 'Poppins', sans-serif;
+      font-family: 'Geist', sans-serif;
       font-size: 14px;
     }
 
@@ -3432,7 +3432,7 @@ body {
       outline: none;
       background: #faf8fc;
       color: var(--ink);
-      font-family: 'Poppins', sans-serif;
+      font-family: 'Geist', sans-serif;
       font-size: 13px;
       transition:
         border-color .2s ease,
@@ -3461,7 +3461,7 @@ body {
       padding: 14px 22px;
       background: var(--bright);
       color: #fff;
-      font-family: 'Poppins', sans-serif;
+      font-family: 'Geist', sans-serif;
       font-size: 13px;
       font-weight: 700;
       cursor: pointer;
@@ -3489,7 +3489,7 @@ body {
 
     .map-heading h2 {
       margin: 0;
-      font-family: 'Poppins', sans-serif;
+      font-family: 'Geist', sans-serif;
       font-size: clamp(30px, 4vw, 48px);
       line-height: 1;
       letter-spacing: -.02em;
@@ -3562,7 +3562,7 @@ body {
 
     .contact-cta h2 {
       margin: 0;
-      font-family: 'Poppins', sans-serif;
+      font-family: 'Geist', sans-serif;
       font-size: clamp(30px, 5vw, 52px);
       line-height: 1;
       letter-spacing: -.02em;
@@ -3802,7 +3802,7 @@ body {
 
   margin-bottom: 18px;
 
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: clamp(42px, 6vw, 72px);
   font-weight: 700;
   line-height: .98;
@@ -3866,7 +3866,7 @@ body {
 .register-intro h2 {
   color: var(--purple);
 
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: clamp(28px, 4vw, 40px);
   line-height: 1.1;
   letter-spacing: -.3px;
@@ -3935,7 +3935,7 @@ body {
   background: var(--pale);
   color: var(--bright);
 
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 11px;
   font-weight: 700;
 }
@@ -3945,7 +3945,7 @@ body {
 
   color: var(--purple);
 
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 21px;
   line-height: 1.2;
 }
@@ -4016,7 +4016,7 @@ body {
   background: var(--white);
   color: var(--ink);
 
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 13px;
 
   outline: none;
@@ -4171,7 +4171,7 @@ body {
 
   color: var(--purple);
 
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 15px;
 }
 
@@ -4248,7 +4248,7 @@ body {
 
   color: var(--purple);
 
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 15px;
 }
 
@@ -4316,7 +4316,7 @@ body {
   background: var(--bright);
   color: var(--white);
 
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 12px;
   font-weight: 700;
 
@@ -4592,7 +4592,7 @@ body {
 .facilities-hero h1 {
   max-width: 760px;
   margin-bottom: 22px;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: clamp(48px, 7vw, 82px);
   font-weight: 700;
   line-height: .97;
@@ -4665,7 +4665,7 @@ body {
   max-width: 720px;
   margin-bottom: 22px;
   color: var(--purple);
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: clamp(35px, 5vw, 58px);
   line-height: 1;
   letter-spacing: -.8px;
@@ -4755,7 +4755,7 @@ body {
   border-radius: 12px;
   background: rgba(255,255,255,.9);
   color: var(--bright);
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 11px;
   font-weight: 700;
 }
@@ -4777,7 +4777,7 @@ body {
 .facility-feature-content h2 {
   margin-bottom: 20px;
   color: var(--purple);
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: clamp(36px, 4.5vw, 55px);
   line-height: 1;
   letter-spacing: -.8px;
@@ -4837,7 +4837,7 @@ body {
 
 .learning-resources-heading h2 {
   color: var(--white);
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: clamp(40px, 5vw, 62px);
   line-height: .98;
   letter-spacing: -.8px;
@@ -4917,7 +4917,7 @@ body {
 
 .resource-card-overlay h3 {
   margin-bottom: 7px;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 20px;
 }
 
@@ -4948,7 +4948,7 @@ body {
 
 .gallery-heading h2 {
   color: var(--purple);
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: clamp(40px, 5vw, 62px);
   line-height: .98;
   letter-spacing: -.8px;
@@ -5055,7 +5055,7 @@ body {
 
 .facilities-cta-inner h2 {
   color: var(--purple);
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: clamp(30px, 4vw, 48px);
   line-height: 1;
   letter-spacing: -.5px;
@@ -5074,7 +5074,7 @@ body {
   border-radius: 10px;
   background: var(--bright);
   color: var(--white);
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Geist', sans-serif;
   font-size: 11px;
   font-weight: 700;
   transition: .25s ease;
