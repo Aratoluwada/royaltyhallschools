@@ -5505,23 +5505,43 @@ body.lightbox-open {
   gap: 14px
 }
 
-/* Why choose RHS: ruled list instead of cards */
+/* Why choose RHS: photo rows */
+.why {
+  padding: 96px 0 0;
+  background: none;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+  gap: 80px;
+  grid-template-columns: .8fr 1.2fr
+}
+
+.why-intro {
+  position: sticky;
+  top: 120px;
+  align-self: start
+}
+
 .why-grid {
   grid-template-columns: 1fr;
   gap: 0
 }
 
 .why-grid article {
-  position: relative;
-  padding: 28px 0 28px 34px;
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 32px;
+  align-items: center;
+  padding: 28px 0;
   border: 0;
   border-top: 1px solid var(--line);
   border-radius: 0;
   transition: none
 }
 
-.why-grid article:last-child {
-  border-bottom: 1px solid var(--line)
+.why-grid article:first-child {
+  border-top: 0;
+  padding-top: 0
 }
 
 .why-grid article:hover {
@@ -5529,85 +5549,145 @@ body.lightbox-open {
   transform: none
 }
 
-.why-grid article::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  top: 40px;
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: var(--leaf)
+.why-grid img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 30%;
+  border-radius: 4px
 }
 
 .why-grid h3 {
-  font-size: clamp(20px, 2vw, 26px);
-  line-height: 1.3;
-  margin-bottom: 8px
+  font-size: clamp(22px, 2.2vw, 30px);
+  line-height: 1.2;
+  margin-bottom: 10px
 }
 
 .why-grid p {
-  font-size: 14px;
-  max-width: 46ch
+  font-size: 15px;
+  line-height: 1.7;
+  max-width: 44ch
 }
 
-/* A complete experience: three steps on one path */
+/* A complete experience: a staircase that grows from Think to Lead */
 .pathway-grid {
   grid-template-columns: repeat(3, 1fr);
   gap: 0;
-  margin-top: 64px
+  align-items: end;
+  margin-top: 56px
 }
 
 .pathway-grid article {
-  position: relative;
-  min-height: 0;
-  padding: 34px 48px 0 0;
-  background: none;
-  border-top: 2px solid var(--purple);
-  border-radius: 0;
+  display: block;
+  padding: 36px 36px 40px;
+  border-radius: 6px 6px 0 0;
+  border: 0;
   transition: none
+}
+
+.pathway-grid article:nth-child(1) {
+  min-height: 250px;
+  background: var(--pale);
+  color: var(--purple)
+}
+
+.pathway-grid article:nth-child(2) {
+  min-height: 340px;
+  background: #5b1f8c;
+  color: #fff
+}
+
+.pathway-grid article:nth-child(3) {
+  min-height: 430px;
+  background: var(--purple);
+  color: #fff
+}
+
+.pathway-grid article:hover {
+  transform: none
+}
+
+.pathway-grid article:nth-child(1):hover {
+  background: var(--pale);
+  color: var(--purple)
+}
+
+.pathway-grid article:nth-child(2):hover {
+  background: #5b1f8c;
+  color: #fff
+}
+
+.pathway-grid article:nth-child(3):hover {
+  background: var(--purple);
+  color: #fff
 }
 
 .pathway-grid article::before {
   content: '';
-  position: absolute;
-  top: -10px;
-  left: 0;
-  width: 18px;
-  height: 18px;
-  box-sizing: border-box;
-  border: 4px solid var(--lavender);
+  display: block;
+  width: 12px;
+  height: 12px;
+  margin-bottom: 22px;
   border-radius: 50%;
   background: var(--leaf)
 }
 
-.pathway-grid article:hover {
-  background: none;
-  color: inherit;
-  transform: none
-}
-
 .pathway-grid h3 {
-  font-size: clamp(28px, 3.4vw, 44px);
-  line-height: 1.1;
+  font-size: clamp(34px, 4.4vw, 58px);
+  line-height: 1.05;
   margin-bottom: 14px
 }
 
 .pathway-grid p,
 .pathway-grid article:hover p {
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.7;
-  color: var(--muted);
-  max-width: 34ch
+  max-width: 30ch;
+  color: inherit;
+  opacity: .82
 }
 
 @media (max-width: 900px) {
+  .why {
+    padding: 64px 0 0;
+    gap: 40px;
+    grid-template-columns: 1fr
+  }
+
+  .why-intro {
+    position: static
+  }
+
   .pathway-grid {
     grid-template-columns: 1fr;
-    gap: 44px
+    gap: 10px;
+    align-items: stretch
+  }
+
+  .pathway-grid article:nth-child(n) {
+    min-height: 0
+  }
+
+  .pathway-grid article:nth-child(2) {
+    margin-left: 24px
+  }
+
+  .pathway-grid article:nth-child(3) {
+    margin-left: 48px
+  }
+}
+
+@media (max-width: 560px) {
+  .why-grid article {
+    grid-template-columns: 1fr;
+    gap: 18px
+  }
+
+  .why-grid img {
+    aspect-ratio: 16 / 10
   }
 
   .pathway-grid article {
-    padding-right: 0
+    padding: 28px 24px
   }
 }
